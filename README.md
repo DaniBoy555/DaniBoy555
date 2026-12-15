@@ -25,14 +25,19 @@ Sou tecnólogo em Análise e Desenvolvimento de Sistemas. Dou aulas de programa�
 
 ## 📊 Minha atividade no GitHub
 
-**750 contribuições nos últimos 12 meses**, segundo o GitHub em 15/12/2026. O total é uma referência da data da consulta. O gráfico do perfil mostra o número atualizado.
-
-[Ver gráfico de contribuições do GitHub](https://github.com/DaniBoy555#js-contribution-activity-description)
-
-<p align="center">
-  <img width="60%" alt="Linguagens mais usadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniBoy555&layout=compact&hide_border=true&title_color=fffefe&text_color=fffefe&bg_color=0d1117&locale=pt-br&custom_title=Linguagens%20nos%20reposit%C3%B3rios%20p%C3%BAblicos">
-</p>
-
-O card estima a proporção de código por linguagem nos repositórios públicos analisados.
+<table>
+  <tr>
+    <td width="48%" valign="top">
+      <strong>Estatísticas do GitHub</strong><br><br>
+      <strong>751</strong> contribuições nos últimos 12 meses<br>
+      <strong>14</strong> seguidores · <strong>8</strong> seguindo<br><br>
+      <sub>Dados do perfil em 15/12/2026</sub><br>
+      <a href="https://github.com/DaniBoy555#js-contribution-activity-description">Ver total atualizado e gráfico oficial</a>
+    </td>
+    <td width="52%" valign="top">
+      <img width="100%" alt="Linguagens mais usadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniBoy555&layout=compact&hide_border=true&title_color=fffefe&text_color=fffefe&bg_color=0d1117&locale=pt-br&custom_title=Linguagens%20nos%20reposit%C3%B3rios%20p%C3%BAblicos">
+    </td>
+  </tr>
+</table>
 
 <p align="center"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=667c89&height=120&section=footer"></p>
