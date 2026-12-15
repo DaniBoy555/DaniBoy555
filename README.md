@@ -23,11 +23,16 @@ Sou tecnólogo em Análise e Desenvolvimento de Sistemas. Dou aulas de programa�
   <img alt="Docker" src="https://img.shields.io/badge/Docker-1F2937?style=for-the-badge&logo=docker&logoColor=2496ED">
 </p>
 
-## 📊 No GitHub
+## 📊 Minha atividade no GitHub
+
+**750 contribuições nos últimos 12 meses**, segundo o GitHub em 15/12/2026. O total é uma referência da data da consulta. O gráfico do perfil mostra o número atualizado.
+
+[Ver gráfico de contribuições do GitHub](https://github.com/DaniBoy555#js-contribution-activity-description)
 
 <p align="center">
-  <img width="53%" alt="Estatísticas do GitHub de Daniel Victor" src="https://github-readme-stats.vercel.app/api?username=DaniBoy555&show_icons=true&count_private=true&hide_border=true&title_color=fffefe&icon_color=667c89&text_color=fffefe&bg_color=0d1117">
-  <img width="40%" alt="Linguagens mais usadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniBoy555&layout=compact&hide_border=true&title_color=fffefe&text_color=fffefe&bg_color=0d1117">
+  <img width="60%" alt="Linguagens mais usadas nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaniBoy555&layout=compact&hide_border=true&title_color=fffefe&text_color=fffefe&bg_color=0d1117&locale=pt-br&custom_title=Linguagens%20nos%20reposit%C3%B3rios%20p%C3%BAblicos">
 </p>
+
+O card estima a proporção de código por linguagem nos repositórios públicos analisados.
 
 <p align="center"><img width="100%" alt="" src="https://capsule-render.vercel.app/api?type=waving&color=667c89&height=120&section=footer"></p>
